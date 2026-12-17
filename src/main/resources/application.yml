@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: larder-api
+
+server:
+  # Only this computer can reach the API. Keep it that way until sign-in is built.
+  address: 127.0.0.1
+  port: 8080
+
+larder:
+  # Turns on the stand-in customer header and pretend deposits. The app won't start with this off
+  # until real sign-in replaces them.
+  demo: true
+  allowed-origins: http://localhost:8081
